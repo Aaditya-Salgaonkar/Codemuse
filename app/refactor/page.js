@@ -128,7 +128,7 @@ Preserve original functionality:
             transition={{ duration: 0.8 }}
             className="mt-12"
           >
-            <div className="bg-white/5 backdrop-blur-md p-6 rounded-2xl shadow-xl border border-indigo-900 max-h-[500px] overflow-auto prose prose-invert">
+            <div className="bg-white/5 backdrop-blur-md p-6 rounded-2xl shadow-xl border border-indigo-900  overflow-auto prose prose-invert">
               <h3 className="text-xl font-semibold mb-4 text-indigo-300">Preview</h3>
               <ReactMarkdown>{refactoredCode}</ReactMarkdown>
             </div>
